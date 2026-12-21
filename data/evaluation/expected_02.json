@@ -1,0 +1,363 @@
+{
+  "items": [
+    {
+      "id": "REQ-001",
+      "page": 1,
+      "text": "须支持内网私有化部署。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": true,
+      "veto": false,
+      "evidence": [
+        "PRO-001"
+      ]
+    },
+    {
+      "id": "REQ-002",
+      "page": 1,
+      "text": "支持离线模型推理。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": false,
+      "veto": false,
+      "evidence": [
+        "PRO-001"
+      ]
+    },
+    {
+      "id": "REQ-003",
+      "page": 2,
+      "text": "须支持稠密与稀疏混合检索。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": true,
+      "veto": false,
+      "evidence": [
+        "PRO-002"
+      ]
+    },
+    {
+      "id": "REQ-004",
+      "page": 2,
+      "text": "支持检索结果重排。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": false,
+      "veto": false,
+      "evidence": [
+        "PRO-002"
+      ]
+    },
+    {
+      "id": "REQ-005",
+      "page": 3,
+      "text": "输出答案应引用原文页码。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": false,
+      "veto": false,
+      "evidence": [
+        "PRO-002"
+      ]
+    },
+    {
+      "id": "REQ-006",
+      "page": 3,
+      "text": "须具备按角色分配权限能力。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": true,
+      "veto": false,
+      "evidence": [
+        "PRO-003"
+      ]
+    },
+    {
+      "id": "REQ-007",
+      "page": 4,
+      "text": "支持操作审计。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": false,
+      "veto": false,
+      "evidence": [
+        "PRO-003"
+      ]
+    },
+    {
+      "id": "REQ-008",
+      "page": 4,
+      "text": "支持传输加密。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": false,
+      "veto": false,
+      "evidence": [
+        "PRO-003"
+      ]
+    },
+    {
+      "id": "REQ-009",
+      "page": 5,
+      "text": "支持敏感字段脱敏。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": false,
+      "veto": false,
+      "evidence": [
+        "PRO-003"
+      ]
+    },
+    {
+      "id": "REQ-010",
+      "page": 5,
+      "text": "须支持至少800用户并发。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": true,
+      "veto": false,
+      "evidence": [
+        "PRO-004"
+      ]
+    },
+    {
+      "id": "REQ-011",
+      "page": 6,
+      "text": "问答首字延迟不超过2秒。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": false,
+      "veto": false,
+      "evidence": [
+        "PRO-004"
+      ]
+    },
+    {
+      "id": "REQ-012",
+      "page": 6,
+      "text": "支持PDF文档导入。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": false,
+      "veto": false,
+      "evidence": [
+        "SOL-001"
+      ]
+    },
+    {
+      "id": "REQ-013",
+      "page": 7,
+      "text": "按部门隔离知识库。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": false,
+      "veto": false,
+      "evidence": [
+        "SOL-001"
+      ]
+    },
+    {
+      "id": "REQ-014",
+      "page": 7,
+      "text": "支持增量更新文档。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": false,
+      "veto": false,
+      "evidence": [
+        "SOL-001"
+      ]
+    },
+    {
+      "id": "REQ-015",
+      "page": 8,
+      "text": "须在120天内交付。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": true,
+      "veto": false,
+      "evidence": [
+        "SOL-002"
+      ]
+    },
+    {
+      "id": "REQ-016",
+      "page": 8,
+      "text": "交付时提供操作手册。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": false,
+      "veto": false,
+      "evidence": [
+        "SOL-002"
+      ]
+    },
+    {
+      "id": "REQ-017",
+      "page": 9,
+      "text": "提供验收测试。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": false,
+      "veto": false,
+      "evidence": [
+        "SOL-002"
+      ]
+    },
+    {
+      "id": "REQ-018",
+      "page": 9,
+      "text": "每日备份。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": false,
+      "veto": false,
+      "evidence": [
+        "SOL-003"
+      ]
+    },
+    {
+      "id": "REQ-019",
+      "page": 10,
+      "text": "故障恢复时间不超过4小时。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": false,
+      "veto": false,
+      "evidence": [
+        "SOL-003"
+      ]
+    },
+    {
+      "id": "REQ-020",
+      "page": 10,
+      "text": "须提供三年维护。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": true,
+      "veto": false,
+      "evidence": [
+        "SER-001"
+      ]
+    },
+    {
+      "id": "REQ-021",
+      "page": 11,
+      "text": "故障响应不超过30分钟。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": false,
+      "veto": false,
+      "evidence": [
+        "SER-001"
+      ]
+    },
+    {
+      "id": "REQ-022",
+      "page": 11,
+      "text": "至少提供两次现场培训。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": false,
+      "veto": false,
+      "evidence": [
+        "SER-002"
+      ]
+    },
+    {
+      "id": "REQ-023",
+      "page": 12,
+      "text": "提供视频教材。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": false,
+      "veto": false,
+      "evidence": [
+        "SER-002"
+      ]
+    },
+    {
+      "id": "REQ-024",
+      "page": 12,
+      "text": "须具备有效的ISO 9001认证，否则投标无效。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": true,
+      "veto": true,
+      "evidence": [
+        "CERT-001"
+      ]
+    },
+    {
+      "id": "REQ-025",
+      "page": 13,
+      "text": "须配备至少2名高级工程师。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": true,
+      "veto": false,
+      "evidence": [
+        "STAFF-002",
+        "STAFF-003"
+      ]
+    },
+    {
+      "id": "REQ-026",
+      "page": 13,
+      "text": "项目负责人须有PMP证书。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": true,
+      "veto": false,
+      "evidence": [
+        "STAFF-001"
+      ]
+    },
+    {
+      "id": "REQ-027",
+      "page": 14,
+      "text": "须提供近三年合同金额至少100万元的政务智能问答案例至少2个。",
+      "status": "完全满足",
+      "risk": "LOW",
+      "mandatory": true,
+      "veto": false,
+      "evidence": [
+        "CASE-001",
+        "CASE-004"
+      ]
+    },
+    {
+      "id": "REQ-028",
+      "page": 14,
+      "text": "具备CMMI五级认证加5分。",
+      "status": "不满足",
+      "risk": "MEDIUM",
+      "mandatory": false,
+      "veto": false,
+      "evidence": [
+        "CERT-002"
+      ]
+    },
+    {
+      "id": "REQ-029",
+      "page": 15,
+      "text": "须提供三年7×24小时现场驻场服务。",
+      "status": "证据不足",
+      "risk": "HIGH",
+      "mandatory": true,
+      "veto": false,
+      "evidence": []
+    },
+    {
+      "id": "REQ-030",
+      "page": 15,
+      "text": "须提供麒麟V10与达梦8联合兼容证明。",
+      "status": "证据不足",
+      "risk": "HIGH",
+      "mandatory": true,
+      "veto": false,
+      "evidence": []
+    }
+  ],
+  "decision": "有条件投标"
+}

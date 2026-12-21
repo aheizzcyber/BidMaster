@@ -1,0 +1,15 @@
+{
+  "proposal": {
+    "paragraphs": 24
+  },
+  "matrix": {
+    "sheets": 4,
+    "requirements": 30
+  },
+  "risk": {
+    "paragraphs": 45
+  },
+  "log": {
+    "readable": true
+  }
+}

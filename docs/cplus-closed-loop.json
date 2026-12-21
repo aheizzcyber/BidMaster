@@ -1,0 +1,38 @@
+{
+  "project_id": "b4138b9d23684734aa721674dff65060",
+  "stage": "COMPLETED",
+  "version": 7,
+  "seconds": 399.97,
+  "requirements": 30,
+  "issues": {},
+  "problems": [],
+  "exports": {
+    "proposal": {
+      "status": 200,
+      "bytes": 42269
+    },
+    "matrix": {
+      "status": 200,
+      "bytes": 14952
+    },
+    "risk": {
+      "status": 200,
+      "bytes": 39544
+    },
+    "log": {
+      "status": 200,
+      "bytes": 74241
+    }
+  },
+  "simulation": true,
+  "matching_statuses": {
+    "完全满足": 30
+  },
+  "risk_levels": {
+    "LOW": 30
+  },
+  "matching_correct": 30,
+  "matching_total": 30,
+  "timing_scope": "full_run_after_upload",
+  "simulated_review": true
+}

@@ -1,0 +1,2296 @@
+[
+  {
+    "scenario": "expected_01",
+    "id": "REQ-001",
+    "gold": [
+      "PRO-001"
+    ],
+    "pool": [
+      "PRO-001",
+      "PRO-003",
+      "SER-001",
+      "SOL-003",
+      "SOL-001",
+      "SOL-002",
+      "ORG-001",
+      "PRO-002",
+      "PRO-004",
+      "SER-002"
+    ],
+    "hits": [
+      "PRO-001",
+      "SOL-001",
+      "PRO-003"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-002",
+    "gold": [
+      "PRO-001"
+    ],
+    "pool": [
+      "PRO-001",
+      "PRO-003",
+      "SOL-001",
+      "PRO-002",
+      "SER-001",
+      "ORG-001",
+      "SOL-003",
+      "PRO-004",
+      "CASE-008",
+      "SER-002"
+    ],
+    "hits": [
+      "PRO-001",
+      "SOL-001",
+      "SER-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-003",
+    "gold": [
+      "PRO-002"
+    ],
+    "pool": [
+      "PRO-002",
+      "SOL-001",
+      "PRO-001",
+      "PRO-003",
+      "SOL-003",
+      "ORG-001",
+      "SER-001",
+      "PRO-004",
+      "SER-002",
+      "CASE-010"
+    ],
+    "hits": [
+      "PRO-002",
+      "SOL-001",
+      "PRO-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-004",
+    "gold": [
+      "PRO-002"
+    ],
+    "pool": [
+      "PRO-002",
+      "SOL-001",
+      "PRO-003",
+      "PRO-001",
+      "SER-001",
+      "SOL-003",
+      "ORG-001",
+      "PRO-004",
+      "CASE-008",
+      "CASE-001"
+    ],
+    "hits": [
+      "PRO-002",
+      "SOL-001",
+      "PRO-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-005",
+    "gold": [
+      "PRO-002"
+    ],
+    "pool": [
+      "PRO-002",
+      "SOL-001",
+      "SER-001",
+      "PRO-004",
+      "PRO-003",
+      "SER-002",
+      "SOL-003",
+      "ORG-001",
+      "PRO-001",
+      "CERT-008"
+    ],
+    "hits": [
+      "PRO-002",
+      "PRO-004",
+      "SOL-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-006",
+    "gold": [
+      "PRO-003"
+    ],
+    "pool": [
+      "PRO-003",
+      "SOL-001",
+      "SOL-003",
+      "SER-001",
+      "SOL-002",
+      "ORG-001",
+      "PRO-002",
+      "PRO-001",
+      "PRO-004",
+      "SER-002"
+    ],
+    "hits": [
+      "PRO-003",
+      "SER-002",
+      "PRO-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-007",
+    "gold": [
+      "PRO-003"
+    ],
+    "pool": [
+      "PRO-003",
+      "PRO-001",
+      "SER-001",
+      "SOL-001",
+      "ORG-001",
+      "PRO-002",
+      "CASE-008",
+      "PRO-004",
+      "CASE-001",
+      "CASE-007"
+    ],
+    "hits": [
+      "PRO-003",
+      "SOL-001",
+      "ORG-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-008",
+    "gold": [
+      "PRO-003"
+    ],
+    "pool": [
+      "PRO-003",
+      "PRO-001",
+      "SOL-001",
+      "SER-001",
+      "PRO-002",
+      "ORG-001",
+      "SOL-003",
+      "CERT-007",
+      "PRO-004",
+      "CERT-004"
+    ],
+    "hits": [
+      "PRO-003",
+      "SOL-001",
+      "PRO-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-009",
+    "gold": [
+      "PRO-003"
+    ],
+    "pool": [
+      "PRO-003",
+      "SOL-001",
+      "SER-001",
+      "PRO-001",
+      "PRO-002",
+      "PRO-004",
+      "SOL-003",
+      "ORG-001",
+      "CERT-002",
+      "CASE-008"
+    ],
+    "hits": [
+      "PRO-003",
+      "SER-001",
+      "PRO-004"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-010",
+    "gold": [
+      "PRO-004"
+    ],
+    "pool": [
+      "PRO-004",
+      "SER-001",
+      "SOL-003",
+      "PRO-003",
+      "PRO-001",
+      "SOL-001",
+      "SOL-002",
+      "ORG-001",
+      "SER-002",
+      "CASE-008"
+    ],
+    "hits": [
+      "PRO-004",
+      "SER-001",
+      "SOL-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-011",
+    "gold": [
+      "PRO-004"
+    ],
+    "pool": [
+      "PRO-004",
+      "CASE-002",
+      "CASE-001",
+      "CASE-008",
+      "CASE-007",
+      "SOL-003",
+      "SER-001",
+      "SOL-002",
+      "SER-002",
+      "CASE-009"
+    ],
+    "hits": [
+      "PRO-004",
+      "CASE-001",
+      "CASE-002"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-012",
+    "gold": [
+      "SOL-001"
+    ],
+    "pool": [
+      "SOL-001",
+      "PRO-003",
+      "PRO-002",
+      "PRO-001",
+      "ORG-001",
+      "SER-001",
+      "SOL-002",
+      "SOL-003",
+      "SER-002",
+      "PRO-004"
+    ],
+    "hits": [
+      "SOL-001",
+      "PRO-002",
+      "ORG-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-013",
+    "gold": [
+      "SOL-001"
+    ],
+    "pool": [
+      "SOL-001",
+      "PRO-002",
+      "PRO-001",
+      "ORG-001",
+      "PRO-003",
+      "SER-001",
+      "SER-002",
+      "SOL-003",
+      "PRO-004",
+      "STAFF-006"
+    ],
+    "hits": [
+      "SOL-001",
+      "STAFF-006",
+      "ORG-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-014",
+    "gold": [
+      "SOL-001"
+    ],
+    "pool": [
+      "SOL-001",
+      "PRO-003",
+      "PRO-002",
+      "SER-001",
+      "SOL-003",
+      "ORG-001",
+      "PRO-001",
+      "SOL-002",
+      "PRO-004",
+      "SER-002"
+    ],
+    "hits": [
+      "SOL-001",
+      "SOL-003",
+      "PRO-002"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-015",
+    "gold": [
+      "SOL-002"
+    ],
+    "pool": [
+      "SOL-002",
+      "SER-001",
+      "SER-002",
+      "CASE-002",
+      "SOL-003",
+      "CASE-006",
+      "CASE-007",
+      "CASE-001",
+      "CASE-008",
+      "PRO-004"
+    ],
+    "hits": [
+      "SOL-002",
+      "SER-001",
+      "SER-002"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-016",
+    "gold": [
+      "SOL-002"
+    ],
+    "pool": [
+      "SOL-002",
+      "SER-002",
+      "SER-001",
+      "PRO-003",
+      "SOL-003",
+      "ORG-001",
+      "SOL-001",
+      "PRO-001",
+      "CASE-005",
+      "CASE-008"
+    ],
+    "hits": [
+      "SER-002",
+      "SOL-002",
+      "PRO-003"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-017",
+    "gold": [
+      "SOL-002"
+    ],
+    "pool": [
+      "SOL-002",
+      "CASE-006",
+      "CASE-008",
+      "CASE-007",
+      "CASE-001",
+      "CASE-003",
+      "PRO-004",
+      "SER-002",
+      "SER-001",
+      "CASE-009"
+    ],
+    "hits": [
+      "SOL-002",
+      "PRO-004",
+      "CASE-003"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-018",
+    "gold": [
+      "SOL-003"
+    ],
+    "pool": [
+      "SOL-003",
+      "SOL-001",
+      "SER-001",
+      "ORG-001",
+      "PRO-003",
+      "PRO-002",
+      "SOL-002",
+      "PRO-004",
+      "SER-002",
+      "PRO-001"
+    ],
+    "hits": [
+      "SOL-003",
+      "SER-001",
+      "SOL-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-019",
+    "gold": [
+      "SOL-003"
+    ],
+    "pool": [
+      "SOL-003",
+      "SER-001",
+      "SOL-002",
+      "PRO-004",
+      "CERT-007",
+      "SER-002",
+      "CERT-006",
+      "CERT-005",
+      "CERT-002",
+      "CERT-004"
+    ],
+    "hits": [
+      "SOL-003",
+      "SER-001",
+      "PRO-004"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-020",
+    "gold": [
+      "SER-001"
+    ],
+    "pool": [
+      "SER-001",
+      "SOL-002",
+      "SOL-003",
+      "SER-002",
+      "CERT-007",
+      "CERT-001",
+      "CERT-002",
+      "CASE-003",
+      "CERT-003",
+      "CERT-008"
+    ],
+    "hits": [
+      "SER-001",
+      "SOL-003",
+      "SER-002"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-021",
+    "gold": [
+      "SER-001"
+    ],
+    "pool": [
+      "SER-001",
+      "SOL-003",
+      "PRO-004",
+      "SOL-002",
+      "ORG-001",
+      "SER-002",
+      "CASE-010",
+      "CASE-008",
+      "CASE-003",
+      "CERT-004"
+    ],
+    "hits": [
+      "SER-001",
+      "SOL-003",
+      "PRO-004"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-022",
+    "gold": [
+      "SER-002"
+    ],
+    "pool": [
+      "SER-002",
+      "SER-001",
+      "SOL-002",
+      "SOL-003",
+      "ORG-001",
+      "SOL-001",
+      "CERT-007",
+      "PRO-004",
+      "CASE-002",
+      "CERT-002"
+    ],
+    "hits": [
+      "SER-002",
+      "CASE-002",
+      "ORG-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-023",
+    "gold": [
+      "SER-002"
+    ],
+    "pool": [
+      "SER-002",
+      "SOL-002",
+      "SOL-001",
+      "SER-001",
+      "ORG-001",
+      "PRO-002",
+      "PRO-003",
+      "PRO-001",
+      "CASE-002",
+      "PRO-004"
+    ],
+    "hits": [
+      "SER-002",
+      "SOL-001",
+      "CASE-002"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-024",
+    "gold": [
+      "CERT-001"
+    ],
+    "pool": [
+      "CERT-001",
+      "CERT-005",
+      "CERT-006",
+      "CERT-004",
+      "CERT-003",
+      "CERT-002",
+      "CERT-007",
+      "CERT-008",
+      "SOL-002",
+      "CASE-009"
+    ],
+    "hits": [
+      "CERT-001",
+      "CERT-005",
+      "CERT-003"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-025",
+    "gold": [
+      "STAFF-002",
+      "STAFF-003"
+    ],
+    "pool": [
+      "STAFF-002",
+      "SOL-002",
+      "STAFF-003",
+      "STAFF-007",
+      "SER-001",
+      "STAFF-004",
+      "SER-002",
+      "PRO-004",
+      "SOL-003",
+      "ORG-001"
+    ],
+    "hits": [
+      "STAFF-003",
+      "STAFF-002",
+      "STAFF-004"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-026",
+    "gold": [
+      "STAFF-001"
+    ],
+    "pool": [
+      "STAFF-001",
+      "SOL-002",
+      "CERT-002",
+      "CERT-001",
+      "CERT-005",
+      "CERT-006",
+      "CERT-007",
+      "CERT-003",
+      "SER-002",
+      "SER-001"
+    ],
+    "hits": [
+      "STAFF-001",
+      "SER-002",
+      "SOL-002"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-027",
+    "gold": [
+      "CASE-001",
+      "CASE-004"
+    ],
+    "pool": [
+      "CASE-001",
+      "CASE-004",
+      "CASE-003",
+      "CASE-002",
+      "CASE-007",
+      "CASE-006",
+      "CASE-005",
+      "CASE-010",
+      "CASE-009",
+      "ORG-001"
+    ],
+    "hits": [
+      "CASE-004",
+      "CASE-001",
+      "CASE-002"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-028",
+    "gold": [
+      "CERT-002"
+    ],
+    "pool": [
+      "CERT-002",
+      "CERT-001",
+      "SER-001",
+      "CERT-006",
+      "CERT-007",
+      "CERT-008",
+      "CERT-003",
+      "CERT-004",
+      "SER-002",
+      "PRO-003"
+    ],
+    "hits": [
+      "CERT-002",
+      "CERT-006",
+      "CERT-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-029",
+    "gold": [
+      "SER-001"
+    ],
+    "pool": [
+      "SER-001",
+      "SER-002",
+      "PRO-001",
+      "PRO-003",
+      "SOL-001",
+      "CERT-007",
+      "SOL-002",
+      "SOL-003",
+      "ORG-001",
+      "PRO-004"
+    ],
+    "hits": [
+      "SER-001",
+      "SOL-003",
+      "SER-002"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_01",
+    "id": "REQ-030",
+    "gold": [
+      "SOL-002"
+    ],
+    "pool": [
+      "PRO-001",
+      "ORG-001",
+      "SER-001",
+      "SOL-002",
+      "SER-002",
+      "CASE-001",
+      "SOL-001",
+      "PRO-003",
+      "SOL-003",
+      "CASE-004"
+    ],
+    "hits": [
+      "PRO-001",
+      "ORG-001",
+      "SER-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 0.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-001",
+    "gold": [
+      "PRO-001"
+    ],
+    "pool": [
+      "PRO-001",
+      "PRO-003",
+      "SER-001",
+      "SOL-003",
+      "SOL-001",
+      "SOL-002",
+      "ORG-001",
+      "PRO-002",
+      "PRO-004",
+      "SER-002"
+    ],
+    "hits": [
+      "PRO-001",
+      "SOL-001",
+      "PRO-003"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-002",
+    "gold": [
+      "PRO-001"
+    ],
+    "pool": [
+      "PRO-001",
+      "PRO-003",
+      "SOL-001",
+      "PRO-002",
+      "SER-001",
+      "ORG-001",
+      "SOL-003",
+      "PRO-004",
+      "CASE-008",
+      "SER-002"
+    ],
+    "hits": [
+      "PRO-001",
+      "SOL-001",
+      "SER-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-003",
+    "gold": [
+      "PRO-002"
+    ],
+    "pool": [
+      "PRO-002",
+      "SOL-001",
+      "PRO-001",
+      "PRO-003",
+      "SOL-003",
+      "ORG-001",
+      "SER-001",
+      "PRO-004",
+      "SER-002",
+      "CASE-010"
+    ],
+    "hits": [
+      "PRO-002",
+      "SOL-001",
+      "PRO-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-004",
+    "gold": [
+      "PRO-002"
+    ],
+    "pool": [
+      "PRO-002",
+      "SOL-001",
+      "PRO-003",
+      "PRO-001",
+      "SER-001",
+      "SOL-003",
+      "ORG-001",
+      "PRO-004",
+      "CASE-008",
+      "CASE-001"
+    ],
+    "hits": [
+      "PRO-002",
+      "SOL-001",
+      "PRO-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-005",
+    "gold": [
+      "PRO-002"
+    ],
+    "pool": [
+      "PRO-002",
+      "SOL-001",
+      "SER-001",
+      "PRO-004",
+      "PRO-003",
+      "SER-002",
+      "SOL-003",
+      "ORG-001",
+      "PRO-001",
+      "CERT-008"
+    ],
+    "hits": [
+      "PRO-002",
+      "PRO-004",
+      "SOL-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-006",
+    "gold": [
+      "PRO-003"
+    ],
+    "pool": [
+      "PRO-003",
+      "SOL-001",
+      "SOL-003",
+      "SER-001",
+      "SOL-002",
+      "ORG-001",
+      "PRO-002",
+      "PRO-001",
+      "PRO-004",
+      "SER-002"
+    ],
+    "hits": [
+      "PRO-003",
+      "SER-002",
+      "PRO-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-007",
+    "gold": [
+      "PRO-003"
+    ],
+    "pool": [
+      "PRO-003",
+      "PRO-001",
+      "SER-001",
+      "SOL-001",
+      "ORG-001",
+      "PRO-002",
+      "CASE-008",
+      "PRO-004",
+      "CASE-001",
+      "CASE-007"
+    ],
+    "hits": [
+      "PRO-003",
+      "SOL-001",
+      "ORG-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-008",
+    "gold": [
+      "PRO-003"
+    ],
+    "pool": [
+      "PRO-003",
+      "PRO-001",
+      "SOL-001",
+      "SER-001",
+      "PRO-002",
+      "ORG-001",
+      "SOL-003",
+      "CERT-007",
+      "PRO-004",
+      "CERT-004"
+    ],
+    "hits": [
+      "PRO-003",
+      "SOL-001",
+      "PRO-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-009",
+    "gold": [
+      "PRO-003"
+    ],
+    "pool": [
+      "PRO-003",
+      "SOL-001",
+      "SER-001",
+      "PRO-001",
+      "PRO-002",
+      "PRO-004",
+      "SOL-003",
+      "ORG-001",
+      "CERT-002",
+      "CASE-008"
+    ],
+    "hits": [
+      "PRO-003",
+      "SER-001",
+      "PRO-004"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-010",
+    "gold": [
+      "PRO-004"
+    ],
+    "pool": [
+      "PRO-004",
+      "SER-001",
+      "SOL-003",
+      "PRO-003",
+      "PRO-001",
+      "SOL-001",
+      "SOL-002",
+      "ORG-001",
+      "SER-002",
+      "CASE-008"
+    ],
+    "hits": [
+      "PRO-004",
+      "SER-001",
+      "SOL-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-011",
+    "gold": [
+      "PRO-004"
+    ],
+    "pool": [
+      "PRO-004",
+      "CASE-002",
+      "CASE-001",
+      "CASE-008",
+      "CASE-007",
+      "SOL-003",
+      "SER-001",
+      "SOL-002",
+      "SER-002",
+      "CASE-009"
+    ],
+    "hits": [
+      "PRO-004",
+      "CASE-001",
+      "CASE-002"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-012",
+    "gold": [
+      "SOL-001"
+    ],
+    "pool": [
+      "SOL-001",
+      "PRO-003",
+      "PRO-002",
+      "PRO-001",
+      "ORG-001",
+      "SER-001",
+      "SOL-002",
+      "SOL-003",
+      "SER-002",
+      "PRO-004"
+    ],
+    "hits": [
+      "SOL-001",
+      "PRO-002",
+      "ORG-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-013",
+    "gold": [
+      "SOL-001"
+    ],
+    "pool": [
+      "SOL-001",
+      "PRO-002",
+      "PRO-001",
+      "ORG-001",
+      "PRO-003",
+      "SER-001",
+      "SER-002",
+      "SOL-003",
+      "PRO-004",
+      "STAFF-006"
+    ],
+    "hits": [
+      "SOL-001",
+      "STAFF-006",
+      "ORG-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-014",
+    "gold": [
+      "SOL-001"
+    ],
+    "pool": [
+      "SOL-001",
+      "PRO-003",
+      "PRO-002",
+      "SER-001",
+      "SOL-003",
+      "ORG-001",
+      "PRO-001",
+      "SOL-002",
+      "PRO-004",
+      "SER-002"
+    ],
+    "hits": [
+      "SOL-001",
+      "SOL-003",
+      "PRO-002"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-015",
+    "gold": [
+      "SOL-002"
+    ],
+    "pool": [
+      "SOL-002",
+      "SER-001",
+      "SER-002",
+      "CASE-002",
+      "SOL-003",
+      "CASE-006",
+      "CASE-007",
+      "CASE-001",
+      "CASE-008",
+      "PRO-004"
+    ],
+    "hits": [
+      "SOL-002",
+      "SER-001",
+      "SER-002"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-016",
+    "gold": [
+      "SOL-002"
+    ],
+    "pool": [
+      "SOL-002",
+      "SER-002",
+      "SER-001",
+      "PRO-003",
+      "SOL-003",
+      "ORG-001",
+      "SOL-001",
+      "PRO-001",
+      "CASE-005",
+      "CASE-008"
+    ],
+    "hits": [
+      "SER-002",
+      "SOL-002",
+      "PRO-003"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-017",
+    "gold": [
+      "SOL-002"
+    ],
+    "pool": [
+      "SOL-002",
+      "CASE-006",
+      "CASE-008",
+      "CASE-007",
+      "CASE-001",
+      "CASE-003",
+      "PRO-004",
+      "SER-002",
+      "SER-001",
+      "CASE-009"
+    ],
+    "hits": [
+      "SOL-002",
+      "PRO-004",
+      "CASE-003"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-018",
+    "gold": [
+      "SOL-003"
+    ],
+    "pool": [
+      "SOL-003",
+      "SOL-001",
+      "SER-001",
+      "ORG-001",
+      "PRO-003",
+      "PRO-002",
+      "SOL-002",
+      "PRO-004",
+      "SER-002",
+      "PRO-001"
+    ],
+    "hits": [
+      "SOL-003",
+      "SER-001",
+      "SOL-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-019",
+    "gold": [
+      "SOL-003"
+    ],
+    "pool": [
+      "SOL-003",
+      "SER-001",
+      "SOL-002",
+      "PRO-004",
+      "CERT-007",
+      "SER-002",
+      "CERT-006",
+      "CERT-005",
+      "CERT-002",
+      "CERT-004"
+    ],
+    "hits": [
+      "SOL-003",
+      "SER-001",
+      "PRO-004"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-020",
+    "gold": [
+      "SER-001"
+    ],
+    "pool": [
+      "SER-001",
+      "SOL-002",
+      "SOL-003",
+      "SER-002",
+      "CERT-007",
+      "CERT-001",
+      "CERT-002",
+      "CASE-003",
+      "CERT-003",
+      "CERT-008"
+    ],
+    "hits": [
+      "SER-001",
+      "SOL-003",
+      "SER-002"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-021",
+    "gold": [
+      "SER-001"
+    ],
+    "pool": [
+      "SER-001",
+      "SOL-003",
+      "PRO-004",
+      "SOL-002",
+      "ORG-001",
+      "SER-002",
+      "CASE-010",
+      "CASE-008",
+      "CASE-003",
+      "CERT-004"
+    ],
+    "hits": [
+      "SER-001",
+      "SOL-003",
+      "PRO-004"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-022",
+    "gold": [
+      "SER-002"
+    ],
+    "pool": [
+      "SER-002",
+      "SER-001",
+      "SOL-002",
+      "SOL-003",
+      "ORG-001",
+      "SOL-001",
+      "CERT-007",
+      "PRO-004",
+      "CASE-002",
+      "CERT-002"
+    ],
+    "hits": [
+      "SER-002",
+      "CASE-002",
+      "ORG-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-023",
+    "gold": [
+      "SER-002"
+    ],
+    "pool": [
+      "SER-002",
+      "SOL-002",
+      "SOL-001",
+      "SER-001",
+      "ORG-001",
+      "PRO-002",
+      "PRO-003",
+      "PRO-001",
+      "CASE-002",
+      "PRO-004"
+    ],
+    "hits": [
+      "SER-002",
+      "SOL-001",
+      "CASE-002"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-024",
+    "gold": [
+      "CERT-001"
+    ],
+    "pool": [
+      "CERT-001",
+      "CERT-005",
+      "CERT-006",
+      "CERT-004",
+      "CERT-003",
+      "CERT-002",
+      "CERT-007",
+      "CERT-008",
+      "SOL-002",
+      "CASE-009"
+    ],
+    "hits": [
+      "CERT-001",
+      "CERT-005",
+      "CERT-003"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-025",
+    "gold": [
+      "STAFF-002",
+      "STAFF-003"
+    ],
+    "pool": [
+      "STAFF-002",
+      "SOL-002",
+      "STAFF-003",
+      "STAFF-007",
+      "SER-001",
+      "STAFF-004",
+      "SER-002",
+      "PRO-004",
+      "SOL-003",
+      "ORG-001"
+    ],
+    "hits": [
+      "STAFF-003",
+      "STAFF-002",
+      "STAFF-004"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-026",
+    "gold": [
+      "STAFF-001"
+    ],
+    "pool": [
+      "STAFF-001",
+      "SOL-002",
+      "CERT-002",
+      "CERT-001",
+      "CERT-005",
+      "CERT-006",
+      "CERT-007",
+      "CERT-003",
+      "SER-002",
+      "SER-001"
+    ],
+    "hits": [
+      "STAFF-001",
+      "SER-002",
+      "SOL-002"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-027",
+    "gold": [
+      "CASE-001",
+      "CASE-004"
+    ],
+    "pool": [
+      "CASE-001",
+      "CASE-004",
+      "CASE-003",
+      "CASE-002",
+      "CASE-007",
+      "CASE-006",
+      "CASE-005",
+      "CASE-010",
+      "CASE-009",
+      "ORG-001"
+    ],
+    "hits": [
+      "CASE-004",
+      "CASE-001",
+      "CASE-002"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_02",
+    "id": "REQ-028",
+    "gold": [
+      "CERT-002"
+    ],
+    "pool": [
+      "CERT-002",
+      "CERT-007",
+      "CERT-001",
+      "SER-001",
+      "CERT-006",
+      "SER-002",
+      "CASE-005",
+      "PRO-004",
+      "SOL-001",
+      "PRO-003"
+    ],
+    "hits": [
+      "CERT-002",
+      "PRO-004",
+      "CERT-006"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-001",
+    "gold": [
+      "PRO-001"
+    ],
+    "pool": [
+      "PRO-001",
+      "PRO-003",
+      "SER-001",
+      "SOL-003",
+      "SOL-001",
+      "SOL-002",
+      "ORG-001",
+      "PRO-002",
+      "PRO-004",
+      "SER-002"
+    ],
+    "hits": [
+      "PRO-001",
+      "SOL-001",
+      "PRO-003"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-002",
+    "gold": [
+      "PRO-001"
+    ],
+    "pool": [
+      "PRO-001",
+      "PRO-003",
+      "SOL-001",
+      "PRO-002",
+      "SER-001",
+      "ORG-001",
+      "SOL-003",
+      "PRO-004",
+      "CASE-008",
+      "SER-002"
+    ],
+    "hits": [
+      "PRO-001",
+      "SOL-001",
+      "SER-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-003",
+    "gold": [
+      "PRO-002"
+    ],
+    "pool": [
+      "PRO-002",
+      "SOL-001",
+      "PRO-001",
+      "PRO-003",
+      "SOL-003",
+      "ORG-001",
+      "SER-001",
+      "PRO-004",
+      "SER-002",
+      "CASE-010"
+    ],
+    "hits": [
+      "PRO-002",
+      "SOL-001",
+      "PRO-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-004",
+    "gold": [
+      "PRO-002"
+    ],
+    "pool": [
+      "PRO-002",
+      "SOL-001",
+      "PRO-003",
+      "PRO-001",
+      "SER-001",
+      "SOL-003",
+      "ORG-001",
+      "PRO-004",
+      "CASE-008",
+      "CASE-001"
+    ],
+    "hits": [
+      "PRO-002",
+      "SOL-001",
+      "PRO-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-005",
+    "gold": [
+      "PRO-002"
+    ],
+    "pool": [
+      "PRO-002",
+      "SOL-001",
+      "SER-001",
+      "PRO-004",
+      "PRO-003",
+      "SER-002",
+      "SOL-003",
+      "ORG-001",
+      "PRO-001",
+      "CERT-008"
+    ],
+    "hits": [
+      "PRO-002",
+      "PRO-004",
+      "SOL-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-006",
+    "gold": [
+      "PRO-003"
+    ],
+    "pool": [
+      "PRO-003",
+      "SOL-001",
+      "SOL-003",
+      "SER-001",
+      "SOL-002",
+      "ORG-001",
+      "PRO-002",
+      "PRO-001",
+      "PRO-004",
+      "SER-002"
+    ],
+    "hits": [
+      "PRO-003",
+      "SER-002",
+      "PRO-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-007",
+    "gold": [
+      "PRO-003"
+    ],
+    "pool": [
+      "PRO-003",
+      "PRO-001",
+      "SER-001",
+      "SOL-001",
+      "ORG-001",
+      "PRO-002",
+      "CASE-008",
+      "PRO-004",
+      "CASE-001",
+      "CASE-007"
+    ],
+    "hits": [
+      "PRO-003",
+      "SOL-001",
+      "ORG-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-008",
+    "gold": [
+      "PRO-003"
+    ],
+    "pool": [
+      "PRO-003",
+      "PRO-001",
+      "SOL-001",
+      "SER-001",
+      "PRO-002",
+      "ORG-001",
+      "SOL-003",
+      "CERT-007",
+      "PRO-004",
+      "CERT-004"
+    ],
+    "hits": [
+      "PRO-003",
+      "SOL-001",
+      "PRO-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-009",
+    "gold": [
+      "PRO-003"
+    ],
+    "pool": [
+      "PRO-003",
+      "SOL-001",
+      "SER-001",
+      "PRO-001",
+      "PRO-002",
+      "PRO-004",
+      "SOL-003",
+      "ORG-001",
+      "CERT-002",
+      "CASE-008"
+    ],
+    "hits": [
+      "PRO-003",
+      "SER-001",
+      "PRO-004"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-010",
+    "gold": [
+      "PRO-004"
+    ],
+    "pool": [
+      "PRO-004",
+      "SER-001",
+      "SOL-003",
+      "PRO-003",
+      "PRO-001",
+      "SOL-001",
+      "SOL-002",
+      "ORG-001",
+      "SER-002",
+      "CASE-008"
+    ],
+    "hits": [
+      "PRO-004",
+      "SER-001",
+      "SOL-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-011",
+    "gold": [
+      "PRO-004"
+    ],
+    "pool": [
+      "PRO-004",
+      "CASE-002",
+      "CASE-001",
+      "CASE-008",
+      "CASE-007",
+      "SOL-003",
+      "SER-001",
+      "SOL-002",
+      "SER-002",
+      "CASE-009"
+    ],
+    "hits": [
+      "PRO-004",
+      "CASE-001",
+      "CASE-002"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-012",
+    "gold": [
+      "SOL-001"
+    ],
+    "pool": [
+      "SOL-001",
+      "PRO-003",
+      "PRO-002",
+      "PRO-001",
+      "ORG-001",
+      "SER-001",
+      "SOL-002",
+      "SOL-003",
+      "SER-002",
+      "PRO-004"
+    ],
+    "hits": [
+      "SOL-001",
+      "PRO-002",
+      "ORG-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-013",
+    "gold": [
+      "SOL-001"
+    ],
+    "pool": [
+      "SOL-001",
+      "PRO-002",
+      "PRO-001",
+      "ORG-001",
+      "PRO-003",
+      "SER-001",
+      "SER-002",
+      "SOL-003",
+      "PRO-004",
+      "STAFF-006"
+    ],
+    "hits": [
+      "SOL-001",
+      "STAFF-006",
+      "ORG-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-014",
+    "gold": [
+      "SOL-001"
+    ],
+    "pool": [
+      "SOL-001",
+      "PRO-003",
+      "PRO-002",
+      "SER-001",
+      "SOL-003",
+      "ORG-001",
+      "PRO-001",
+      "SOL-002",
+      "PRO-004",
+      "SER-002"
+    ],
+    "hits": [
+      "SOL-001",
+      "SOL-003",
+      "PRO-002"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-015",
+    "gold": [
+      "SOL-002"
+    ],
+    "pool": [
+      "SOL-002",
+      "SER-001",
+      "SER-002",
+      "CASE-002",
+      "SOL-003",
+      "CASE-006",
+      "CASE-007",
+      "CASE-001",
+      "CASE-008",
+      "PRO-004"
+    ],
+    "hits": [
+      "SOL-002",
+      "SER-001",
+      "SER-002"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-016",
+    "gold": [
+      "SOL-002"
+    ],
+    "pool": [
+      "SOL-002",
+      "SER-002",
+      "SER-001",
+      "PRO-003",
+      "SOL-003",
+      "ORG-001",
+      "SOL-001",
+      "PRO-001",
+      "CASE-005",
+      "CASE-008"
+    ],
+    "hits": [
+      "SER-002",
+      "SOL-002",
+      "PRO-003"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-017",
+    "gold": [
+      "SOL-002"
+    ],
+    "pool": [
+      "SOL-002",
+      "CASE-006",
+      "CASE-008",
+      "CASE-007",
+      "CASE-001",
+      "CASE-003",
+      "PRO-004",
+      "SER-002",
+      "SER-001",
+      "CASE-009"
+    ],
+    "hits": [
+      "SOL-002",
+      "PRO-004",
+      "CASE-003"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-018",
+    "gold": [
+      "SOL-003"
+    ],
+    "pool": [
+      "SOL-003",
+      "SOL-001",
+      "SER-001",
+      "ORG-001",
+      "PRO-003",
+      "PRO-002",
+      "SOL-002",
+      "PRO-004",
+      "SER-002",
+      "PRO-001"
+    ],
+    "hits": [
+      "SOL-003",
+      "SER-001",
+      "SOL-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-019",
+    "gold": [
+      "SOL-003"
+    ],
+    "pool": [
+      "SOL-003",
+      "SER-001",
+      "SOL-002",
+      "PRO-004",
+      "CERT-007",
+      "SER-002",
+      "CERT-006",
+      "CERT-005",
+      "CERT-002",
+      "CERT-004"
+    ],
+    "hits": [
+      "SOL-003",
+      "SER-001",
+      "PRO-004"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-020",
+    "gold": [
+      "SER-001"
+    ],
+    "pool": [
+      "SER-001",
+      "SOL-002",
+      "SOL-003",
+      "SER-002",
+      "CERT-007",
+      "CERT-001",
+      "CERT-002",
+      "CASE-003",
+      "CERT-003",
+      "CERT-008"
+    ],
+    "hits": [
+      "SER-001",
+      "SOL-003",
+      "SER-002"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-021",
+    "gold": [
+      "SER-001"
+    ],
+    "pool": [
+      "SER-001",
+      "SOL-003",
+      "PRO-004",
+      "SOL-002",
+      "ORG-001",
+      "SER-002",
+      "CASE-010",
+      "CASE-008",
+      "CASE-003",
+      "CERT-004"
+    ],
+    "hits": [
+      "SER-001",
+      "SOL-003",
+      "PRO-004"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-022",
+    "gold": [
+      "SER-002"
+    ],
+    "pool": [
+      "SER-002",
+      "SER-001",
+      "SOL-002",
+      "SOL-003",
+      "ORG-001",
+      "SOL-001",
+      "CERT-007",
+      "PRO-004",
+      "CASE-002",
+      "CERT-002"
+    ],
+    "hits": [
+      "SER-002",
+      "CASE-002",
+      "ORG-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-023",
+    "gold": [
+      "SER-002"
+    ],
+    "pool": [
+      "SER-002",
+      "SOL-002",
+      "SOL-001",
+      "SER-001",
+      "ORG-001",
+      "PRO-002",
+      "PRO-003",
+      "PRO-001",
+      "CASE-002",
+      "PRO-004"
+    ],
+    "hits": [
+      "SER-002",
+      "SOL-001",
+      "CASE-002"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-024",
+    "gold": [
+      "CERT-001"
+    ],
+    "pool": [
+      "CERT-001",
+      "CERT-005",
+      "CERT-006",
+      "CERT-004",
+      "CERT-003",
+      "CERT-002",
+      "CERT-007",
+      "CERT-008",
+      "SOL-002",
+      "CASE-009"
+    ],
+    "hits": [
+      "CERT-001",
+      "CERT-005",
+      "CERT-003"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-025",
+    "gold": [
+      "STAFF-002",
+      "STAFF-003"
+    ],
+    "pool": [
+      "STAFF-002",
+      "SOL-002",
+      "STAFF-003",
+      "STAFF-007",
+      "SER-001",
+      "STAFF-004",
+      "SER-002",
+      "PRO-004",
+      "SOL-003",
+      "ORG-001"
+    ],
+    "hits": [
+      "STAFF-003",
+      "STAFF-002",
+      "STAFF-004"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-026",
+    "gold": [
+      "STAFF-001"
+    ],
+    "pool": [
+      "STAFF-001",
+      "SOL-002",
+      "CERT-002",
+      "CERT-001",
+      "CERT-005",
+      "CERT-006",
+      "CERT-007",
+      "CERT-003",
+      "SER-002",
+      "SER-001"
+    ],
+    "hits": [
+      "STAFF-001",
+      "SER-002",
+      "SOL-002"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-027",
+    "gold": [
+      "CASE-001",
+      "CASE-004"
+    ],
+    "pool": [
+      "CASE-001",
+      "CASE-004",
+      "CASE-005",
+      "CASE-003",
+      "CASE-007",
+      "CASE-006",
+      "CASE-002",
+      "CASE-010",
+      "CASE-009",
+      "CASE-008"
+    ],
+    "hits": [
+      "CASE-004",
+      "CASE-001",
+      "CASE-002"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-028",
+    "gold": [
+      "CERT-002"
+    ],
+    "pool": [
+      "CERT-002",
+      "CERT-001",
+      "CERT-007",
+      "CERT-004",
+      "CERT-006",
+      "SOL-002",
+      "SER-001",
+      "CASE-005",
+      "CASE-006",
+      "CASE-009"
+    ],
+    "hits": [
+      "CERT-002",
+      "CERT-006",
+      "CERT-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-029",
+    "gold": [
+      "SER-001"
+    ],
+    "pool": [
+      "SER-001",
+      "SER-002",
+      "PRO-001",
+      "PRO-003",
+      "SOL-001",
+      "CERT-007",
+      "SOL-002",
+      "SOL-003",
+      "ORG-001",
+      "PRO-004"
+    ],
+    "hits": [
+      "SER-001",
+      "SOL-003",
+      "SER-002"
+    ],
+    "recall10": 1.0,
+    "recall3": 1.0
+  },
+  {
+    "scenario": "expected_03",
+    "id": "REQ-030",
+    "gold": [
+      "SOL-002"
+    ],
+    "pool": [
+      "PRO-001",
+      "ORG-001",
+      "SER-001",
+      "SOL-002",
+      "SER-002",
+      "CASE-001",
+      "SOL-001",
+      "PRO-003",
+      "SOL-003",
+      "CASE-004"
+    ],
+    "hits": [
+      "PRO-001",
+      "ORG-001",
+      "SER-001"
+    ],
+    "recall10": 1.0,
+    "recall3": 0.0
+  }
+]

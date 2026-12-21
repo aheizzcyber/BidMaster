@@ -1,0 +1,25 @@
+import {chromium,expect} from '@playwright/test'
+const browser=await chromium.launch({channel:'msedge',headless:true})
+const page=await browser.newPage({viewport:{width:1440,height:1000}})
+const errors=[]
+page.on('pageerror',e=>errors.push(e.name))
+try{
+ await page.goto('http://127.0.0.1:5173/')
+ await page.getByRole('button',{name:/张明/}).click()
+ await page.goto('http://127.0.0.1:5173/#/project/1c84e15fd8684929a4968cf7517806b4')
+ await expect(page.getByRole('heading',{name:/解析复核/})).toBeVisible()
+ await page.getByRole('button',{name:'查看招标PDF原文',exact:true}).click()
+ const dialog=page.getByRole('dialog')
+ await expect(dialog).toContainText('共 50 页',{timeout:30000})
+ await expect(dialog).toContainText('已显示第 1 页原文',{timeout:30000})
+ await dialog.getByRole('button',{name:'下一页',exact:true}).click()
+ await expect(dialog).toContainText('已显示第 2 页原文',{timeout:30000})
+ await page.screenshot({path:'../docs/reviews/Cplus真实PDF预览.png'})
+ await page.keyboard.press('Escape')
+ await page.goto('http://127.0.0.1:5173/#/project/b4138b9d23684734aa721674dff65060')
+ await expect(page.getByTestId('project-status')).toHaveText('已完成')
+ await expect(page.getByRole('button',{name:'正式导出',exact:true})).toBeEnabled()
+ await page.screenshot({path:'../docs/reviews/Cplus完整模拟结果.png',fullPage:true})
+ expect(errors).toEqual([])
+ console.log('LIVE_SMOKE_PASS real_pdf_50_pages page_navigation completed_simulation formal_export_enabled')
+}finally{await browser.close()}

@@ -1,0 +1,388 @@
+[
+  {
+    "group": "profiles",
+    "id": "ORG-001",
+    "title": "企业概况",
+    "content": "专注政务知识管理平台。2024至2026年案例台账完整。",
+    "path": "profiles/ORG-001.pdf",
+    "facts": {
+      "complete": true
+    }
+  },
+  {
+    "group": "certificates",
+    "id": "CERT-001",
+    "title": "ISO 9001 认证证书",
+    "content": "ISO 9001 认证有效期2024年1月1日至2027年12月31日。",
+    "path": "certificates/CERT-001.pdf",
+    "facts": {
+      "name": "ISO 9001",
+      "level": null,
+      "start": "2024-01-01",
+      "end": "2027-12-31"
+    }
+  },
+  {
+    "group": "certificates",
+    "id": "CERT-002",
+    "title": "CMMI 认证证书",
+    "content": "CMMI 三级认证有效期2024年1月1日至2027年12月31日。",
+    "path": "certificates/CERT-002.pdf",
+    "facts": {
+      "name": "CMMI",
+      "level": 3,
+      "start": "2024-01-01",
+      "end": "2027-12-31"
+    }
+  },
+  {
+    "group": "certificates",
+    "id": "CERT-003",
+    "title": "ISO 27001 认证证书",
+    "content": "ISO 27001 认证有效期2024年1月1日至2027年12月31日。",
+    "path": "certificates/CERT-003.pdf",
+    "facts": {
+      "name": "ISO 27001",
+      "level": null,
+      "start": "2024-01-01",
+      "end": "2027-12-31"
+    }
+  },
+  {
+    "group": "certificates",
+    "id": "CERT-004",
+    "title": "ISO 20000 认证证书",
+    "content": "ISO 20000 认证有效期2024年1月1日至2027年12月31日。",
+    "path": "certificates/CERT-004.pdf",
+    "facts": {
+      "name": "ISO 20000",
+      "level": null,
+      "start": "2024-01-01",
+      "end": "2027-12-31"
+    }
+  },
+  {
+    "group": "certificates",
+    "id": "CERT-005",
+    "title": "ISO 14001 认证证书",
+    "content": "ISO 14001 认证有效期2024年1月1日至2027年12月31日。",
+    "path": "certificates/CERT-005.pdf",
+    "facts": {
+      "name": "ISO 14001",
+      "level": null,
+      "start": "2024-01-01",
+      "end": "2027-12-31"
+    }
+  },
+  {
+    "group": "certificates",
+    "id": "CERT-006",
+    "title": "ISO 45001 认证证书",
+    "content": "ISO 45001 认证有效期2024年1月1日至2027年12月31日。",
+    "path": "certificates/CERT-006.pdf",
+    "facts": {
+      "name": "ISO 45001",
+      "level": null,
+      "start": "2024-01-01",
+      "end": "2027-12-31"
+    }
+  },
+  {
+    "group": "certificates",
+    "id": "CERT-007",
+    "title": "ITSS 认证证书",
+    "content": "ITSS 认证有效期2024年1月1日至2027年12月31日。",
+    "path": "certificates/CERT-007.pdf",
+    "facts": {
+      "name": "ITSS",
+      "level": null,
+      "start": "2024-01-01",
+      "end": "2027-12-31"
+    }
+  },
+  {
+    "group": "certificates",
+    "id": "CERT-008",
+    "title": "ISO 22301 认证证书",
+    "content": "ISO 22301 认证有效期2024年1月1日至2027年12月31日。",
+    "path": "certificates/CERT-008.pdf",
+    "facts": {
+      "name": "ISO 22301",
+      "level": null,
+      "start": "2024-01-01",
+      "end": "2027-12-31"
+    }
+  },
+  {
+    "group": "cases",
+    "id": "CASE-001",
+    "title": "第1区政务问答平台验收报告",
+    "content": "第1区政务智能问答平台，合同金额115万元，2025年1月10日验收合格。",
+    "path": "cases/CASE-001.pdf",
+    "facts": {
+      "sector": "政务",
+      "amount": 115,
+      "date": "2025-01-10"
+    }
+  },
+  {
+    "group": "cases",
+    "id": "CASE-002",
+    "title": "第2区教育问答平台验收报告",
+    "content": "第2区教育智能问答平台，合同金额120万元，2025年2月10日验收合格。",
+    "path": "cases/CASE-002.pdf",
+    "facts": {
+      "sector": "教育",
+      "amount": 120,
+      "date": "2025-02-10"
+    }
+  },
+  {
+    "group": "cases",
+    "id": "CASE-003",
+    "title": "第3区电力问答平台验收报告",
+    "content": "第3区电力智能问答平台，合同金额125万元，2025年3月10日验收合格。",
+    "path": "cases/CASE-003.pdf",
+    "facts": {
+      "sector": "电力",
+      "amount": 125,
+      "date": "2025-03-10"
+    }
+  },
+  {
+    "group": "cases",
+    "id": "CASE-004",
+    "title": "第4区政务问答平台验收报告",
+    "content": "第4区政务智能问答平台，合同金额130万元，2025年4月10日验收合格。",
+    "path": "cases/CASE-004.pdf",
+    "facts": {
+      "sector": "政务",
+      "amount": 130,
+      "date": "2025-04-10"
+    }
+  },
+  {
+    "group": "cases",
+    "id": "CASE-005",
+    "title": "第5区制造问答平台验收报告",
+    "content": "第5区制造智能问答平台，合同金额135万元，2025年5月10日验收合格。",
+    "path": "cases/CASE-005.pdf",
+    "facts": {
+      "sector": "制造",
+      "amount": 135,
+      "date": "2025-05-10"
+    }
+  },
+  {
+    "group": "cases",
+    "id": "CASE-006",
+    "title": "第6区零售问答平台验收报告",
+    "content": "第6区零售智能问答平台，合同金额140万元，2025年6月10日验收合格。",
+    "path": "cases/CASE-006.pdf",
+    "facts": {
+      "sector": "零售",
+      "amount": 140,
+      "date": "2025-06-10"
+    }
+  },
+  {
+    "group": "cases",
+    "id": "CASE-007",
+    "title": "第7区农业问答平台验收报告",
+    "content": "第7区农业智能问答平台，合同金额145万元，2025年7月10日验收合格。",
+    "path": "cases/CASE-007.pdf",
+    "facts": {
+      "sector": "农业",
+      "amount": 145,
+      "date": "2025-07-10"
+    }
+  },
+  {
+    "group": "cases",
+    "id": "CASE-008",
+    "title": "第8区银行问答平台验收报告",
+    "content": "第8区银行智能问答平台，合同金额150万元，2025年8月10日验收合格。",
+    "path": "cases/CASE-008.pdf",
+    "facts": {
+      "sector": "银行",
+      "amount": 150,
+      "date": "2025-08-10"
+    }
+  },
+  {
+    "group": "cases",
+    "id": "CASE-009",
+    "title": "第9区物流问答平台验收报告",
+    "content": "第9区物流智能问答平台，合同金额155万元，2025年9月10日验收合格。",
+    "path": "cases/CASE-009.pdf",
+    "facts": {
+      "sector": "物流",
+      "amount": 155,
+      "date": "2025-09-10"
+    }
+  },
+  {
+    "group": "cases",
+    "id": "CASE-010",
+    "title": "第10区交通问答平台验收报告",
+    "content": "第10区交通智能问答平台，合同金额160万元，2025年10月10日验收合格。",
+    "path": "cases/CASE-010.pdf",
+    "facts": {
+      "sector": "交通",
+      "amount": 160,
+      "date": "2025-10-10"
+    }
+  },
+  {
+    "group": "personnel",
+    "id": "STAFF-001",
+    "title": "林峰 人员档案",
+    "content": "林峰 项目负责人 PMP",
+    "path": "personnel/STAFF-001.pdf",
+    "facts": {
+      "role": "项目负责人 PMP"
+    }
+  },
+  {
+    "group": "personnel",
+    "id": "STAFF-002",
+    "title": "陈欣 人员档案",
+    "content": "陈欣 高级工程师",
+    "path": "personnel/STAFF-002.pdf",
+    "facts": {
+      "role": "高级工程师"
+    }
+  },
+  {
+    "group": "personnel",
+    "id": "STAFF-003",
+    "title": "赵安 人员档案",
+    "content": "赵安 高级工程师",
+    "path": "personnel/STAFF-003.pdf",
+    "facts": {
+      "role": "高级工程师"
+    }
+  },
+  {
+    "group": "personnel",
+    "id": "STAFF-004",
+    "title": "周然 人员档案",
+    "content": "周然 工程师",
+    "path": "personnel/STAFF-004.pdf",
+    "facts": {
+      "role": "工程师"
+    }
+  },
+  {
+    "group": "personnel",
+    "id": "STAFF-005",
+    "title": "刘洋 人员档案",
+    "content": "刘洋 工程师",
+    "path": "personnel/STAFF-005.pdf",
+    "facts": {
+      "role": "工程师"
+    }
+  },
+  {
+    "group": "personnel",
+    "id": "STAFF-006",
+    "title": "齐乐 人员档案",
+    "content": "齐乐 工程师",
+    "path": "personnel/STAFF-006.pdf",
+    "facts": {
+      "role": "工程师"
+    }
+  },
+  {
+    "group": "personnel",
+    "id": "STAFF-007",
+    "title": "孙铭 人员档案",
+    "content": "孙铭 工程师",
+    "path": "personnel/STAFF-007.pdf",
+    "facts": {
+      "role": "工程师"
+    }
+  },
+  {
+    "group": "personnel",
+    "id": "STAFF-008",
+    "title": "郑雪 人员档案",
+    "content": "郑雪 工程师",
+    "path": "personnel/STAFF-008.pdf",
+    "facts": {
+      "role": "工程师"
+    }
+  },
+  {
+    "group": "products",
+    "id": "PRO-001",
+    "title": "私有化平台说明",
+    "content": "平台支持内网私有化部署，支持离线模型推理。",
+    "path": "products/PRO-001.pdf",
+    "facts": {}
+  },
+  {
+    "group": "products",
+    "id": "PRO-002",
+    "title": "知识检索白皮书",
+    "content": "采用稠密和稀疏混合检索，支持重排及原文页码引用。",
+    "path": "products/PRO-002.pdf",
+    "facts": {}
+  },
+  {
+    "group": "products",
+    "id": "PRO-003",
+    "title": "安全白皮书",
+    "content": "支持角色权限控制、操作审计、传输加密和敏感字段脱敏。",
+    "path": "products/PRO-003.pdf",
+    "facts": {}
+  },
+  {
+    "group": "products",
+    "id": "PRO-004",
+    "title": "性能测试报告",
+    "content": "标准集群实测并发800用户，问答首字延迟不超过2秒。",
+    "path": "products/PRO-004.pdf",
+    "facts": {}
+  },
+  {
+    "group": "solutions",
+    "id": "SOL-001",
+    "title": "知识治理方案",
+    "content": "支持PDF导入、按部门隔离知识库、文档增量更新。",
+    "path": "solutions/SOL-001.pdf",
+    "facts": {}
+  },
+  {
+    "group": "solutions",
+    "id": "SOL-002",
+    "title": "项目交付方案",
+    "content": "交付周期120天，含部署、培训、验收测试及操作手册。",
+    "path": "solutions/SOL-002.pdf",
+    "facts": {}
+  },
+  {
+    "group": "solutions",
+    "id": "SOL-003",
+    "title": "灾备方案",
+    "content": "每日备份，故障恢复时间不超过4小时。",
+    "path": "solutions/SOL-003.pdf",
+    "facts": {}
+  },
+  {
+    "group": "services",
+    "id": "SER-001",
+    "title": "维护规范",
+    "content": "提供三年维护，工作日远程支持，故障响应时间不超过30分钟。",
+    "path": "services/SER-001.pdf",
+    "facts": {}
+  },
+  {
+    "group": "services",
+    "id": "SER-002",
+    "title": "培训规范",
+    "content": "交付期提供两次现场培训及视频教材。",
+    "path": "services/SER-002.pdf",
+    "facts": {}
+  }
+]

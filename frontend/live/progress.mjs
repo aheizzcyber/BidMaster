@@ -1,0 +1,22 @@
+import {chromium,expect} from '@playwright/test'
+const browser=await chromium.launch({channel:'msedge'})
+try{
+ const page=await browser.newPage()
+ await page.goto('http://127.0.0.1:5173/')
+ await page.getByRole('button',{name:/张明/}).click()
+ await page.goto('http://127.0.0.1:5173/#/project/1c84e15fd8684929a4968cf7517806b4')
+ await expect(page.getByTestId('project-status')).toHaveText('待解析复核')
+ const panel=page.locator('.analysis-progress')
+ await expect(panel).toContainText('7 项待确认',{timeout:3000})
+ const graph=panel.locator('.vue-flow')
+ await expect(graph).toHaveCount(0)
+ await panel.getByText('查看智能体协作详情').click()
+ await expect(graph.getByText(/招标解析 Agent/)).toBeVisible()
+ await expect(graph.locator('.vue-flow__edge')).toHaveCount(6)
+ await panel.screenshot({path:'test-results/progress.png'})
+ await panel.getByText('收起智能体协作详情').click()
+ await expect(graph).toHaveCount(0)
+ await panel.getByText('立即复核').click()
+ await expect(page.getByRole('heading',{name:/解析复核/})).toBeInViewport()
+ console.log('PASS')
+}finally{await browser.close()}
